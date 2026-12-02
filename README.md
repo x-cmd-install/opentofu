@@ -33,27 +33,27 @@ Total: **519,651** lines of code across **4044** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.13.11` (2026-11-30)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 164
 
 ## Popularity
 
-- **Stars**: 31,053 · **Forks**: 1,452 · **Open issues**: 1,901 · **Contributors**: 218
+- **Stars**: 31,067 · **Forks**: 1,457 · **Open issues**: 1,902 · **Contributors**: 218
 
 ## Totals (cumulative)
 
-- **Releases**: 116 · **Merged PRs**: 2400 · **Open PRs**: 68 · **Closed issues**: 1583 · **Open issues**: 318 · **Commits**: 34031
+- **Releases**: 116 · **Merged PRs**: 2401 · **Open PRs**: 73 · **Closed issues**: 1584 · **Open issues**: 318 · **Commits**: 34032
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 6 | 51 | 18 | 8 | 28 | 48 |
-| last60d | 2026-10-02 | 10 | 125 | 23 | 47 | 60 | 128 |
-| 90d | 2026-09-02 | 14 | 170 | 29 | 61 | 68 | 171 |
-| last180d | 2026-06-04 | 26 | 354 | 34 | 131 | 86 | 428 |
-| 360d | 2025-12-06 | 42 | 728 | 40 | 330 | 119 | 861 |
-| last720d | 2024-12-11 | 74 | 1399 | 61 | 648 | 217 | 1636 |
+| 30d | 2026-11-02 | 6 | 50 | 21 | 9 | 28 | 49 |
+| last60d | 2026-10-03 | 10 | 125 | 29 | 48 | 60 | 129 |
+| 90d | 2026-09-03 | 14 | 164 | 33 | 61 | 68 | 172 |
+| last180d | 2026-06-05 | 26 | 350 | 39 | 132 | 86 | 429 |
+| 360d | 2025-12-07 | 42 | 729 | 45 | 331 | 119 | 862 |
+| last720d | 2024-12-12 | 74 | 1397 | 66 | 649 | 216 | 1629 |
 
 ## Release assets
 
@@ -233,4 +233,4 @@ Install metadata for opentofu lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:45:31Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:25:53Z._
