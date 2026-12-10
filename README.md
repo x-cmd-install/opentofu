@@ -14,11 +14,11 @@ x install opentofu
 
 ## Code insight
 
-Total: **520,352** lines of code across **4044** files in the top 5 languages.
+Total: **520,375** lines of code across **4044** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 453,195 | 70,560 | 63,489 | 1947 |
+| Go | 453,218 | 70,550 | 63,338 | 1947 |
 | Json | 42,633 | 0 | 9 | 428 |
 | Hcl | 15,693 | 984 | 2,791 | 1610 |
 | Protobuf | 7,826 | 3,556 | 1,769 | 24 |
@@ -33,27 +33,27 @@ Total: **520,352** lines of code across **4044** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.13.11` (2026-11-30)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-10
 - **Assets in release**: 164
 
 ## Popularity
 
-- **Stars**: 31,132 · **Forks**: 1,466 · **Open issues**: 1,904 · **Contributors**: 218
+- **Stars**: 31,152 · **Forks**: 1,468 · **Open issues**: 1,905 · **Contributors**: 218
 
 ## Totals (cumulative)
 
-- **Releases**: 116 · **Merged PRs**: 2411 · **Open PRs**: 77 · **Closed issues**: 1594 · **Open issues**: 310 · **Commits**: 34048
+- **Releases**: 116 · **Merged PRs**: 2415 · **Open PRs**: 75 · **Closed issues**: 1595 · **Open issues**: 310 · **Commits**: 34054
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 3 | 44 | 24 | 12 | 21 | 47 |
-| last60d | 2026-10-10 | 10 | 122 | 33 | 46 | 48 | 133 |
-| 90d | 2026-09-10 | 14 | 166 | 36 | 67 | 58 | 185 |
-| last180d | 2026-06-12 | 26 | 351 | 43 | 132 | 78 | 427 |
-| 360d | 2025-12-14 | 39 | 713 | 49 | 329 | 110 | 857 |
-| last720d | 2024-12-19 | 73 | 1404 | 68 | 652 | 206 | 1642 |
+| 30d | 2026-11-10 | 3 | 47 | 22 | 13 | 19 | 55 |
+| last60d | 2026-10-11 | 10 | 126 | 31 | 47 | 48 | 141 |
+| 90d | 2026-09-11 | 14 | 170 | 34 | 68 | 58 | 193 |
+| last180d | 2026-06-13 | 24 | 355 | 41 | 133 | 78 | 435 |
+| 360d | 2025-12-15 | 39 | 713 | 47 | 328 | 109 | 865 |
+| last720d | 2024-12-20 | 73 | 1406 | 66 | 653 | 206 | 1648 |
 
 ## Release assets
 
@@ -233,4 +233,4 @@ Install metadata for opentofu lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:35:32Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:00:51Z._
