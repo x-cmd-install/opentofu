@@ -14,11 +14,11 @@ x install opentofu
 
 ## Code insight
 
-Total: **520,375** lines of code across **4044** files in the top 5 languages.
+Total: **520,392** lines of code across **4044** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 453,218 | 70,550 | 63,338 | 1947 |
+| Go | 453,235 | 70,551 | 63,344 | 1947 |
 | Json | 42,633 | 0 | 9 | 428 |
 | Hcl | 15,693 | 984 | 2,791 | 1610 |
 | Protobuf | 7,826 | 3,556 | 1,769 | 24 |
@@ -38,22 +38,22 @@ Total: **520,375** lines of code across **4044** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 31,152 · **Forks**: 1,468 · **Open issues**: 1,905 · **Contributors**: 218
+- **Stars**: 31,165 · **Forks**: 1,469 · **Open issues**: 1,907 · **Contributors**: 218
 
 ## Totals (cumulative)
 
-- **Releases**: 116 · **Merged PRs**: 2415 · **Open PRs**: 75 · **Closed issues**: 1595 · **Open issues**: 310 · **Commits**: 34054
+- **Releases**: 116 · **Merged PRs**: 2416 · **Open PRs**: 82 · **Closed issues**: 1596 · **Open issues**: 311 · **Commits**: 34056
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 47 | 22 | 13 | 19 | 55 |
-| last60d | 2026-10-11 | 10 | 126 | 31 | 47 | 48 | 141 |
-| 90d | 2026-09-11 | 14 | 170 | 34 | 68 | 58 | 193 |
-| last180d | 2026-06-13 | 24 | 355 | 41 | 133 | 78 | 435 |
-| 360d | 2025-12-15 | 39 | 713 | 47 | 328 | 109 | 865 |
-| last720d | 2024-12-20 | 73 | 1406 | 66 | 653 | 206 | 1648 |
+| 30d | 2026-11-11 | 3 | 44 | 28 | 12 | 19 | 57 |
+| last60d | 2026-10-12 | 10 | 122 | 38 | 28 | 39 | 143 |
+| 90d | 2026-09-12 | 14 | 171 | 41 | 69 | 59 | 195 |
+| last180d | 2026-06-14 | 24 | 356 | 48 | 132 | 79 | 437 |
+| 360d | 2025-12-16 | 39 | 709 | 54 | 328 | 110 | 867 |
+| last720d | 2024-12-21 | 73 | 1407 | 73 | 654 | 207 | 1648 |
 
 ## Release assets
 
@@ -233,4 +233,4 @@ Install metadata for opentofu lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:00:51Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:29:24Z._
