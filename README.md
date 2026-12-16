@@ -38,22 +38,22 @@ Total: **522,190** lines of code across **4055** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 31,239 · **Forks**: 1,471 · **Open issues**: 1,918 · **Contributors**: 218
+- **Stars**: 31,251 · **Forks**: 1,472 · **Open issues**: 1,920 · **Contributors**: 218
 
 ## Totals (cumulative)
 
-- **Releases**: 116 · **Merged PRs**: 2429 · **Open PRs**: 72 · **Closed issues**: 1599 · **Open issues**: 319 · **Commits**: 34117
+- **Releases**: 116 · **Merged PRs**: 2429 · **Open PRs**: 72 · **Closed issues**: 1605 · **Open issues**: 315 · **Commits**: 34117
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 3 | 52 | 19 | 13 | 27 | 102 |
-| last60d | 2026-10-16 | 9 | 116 | 28 | 28 | 44 | 172 |
-| 90d | 2026-09-16 | 14 | 182 | 30 | 69 | 67 | 248 |
-| last180d | 2026-06-18 | 24 | 344 | 38 | 130 | 84 | 474 |
-| 360d | 2025-12-20 | 38 | 709 | 44 | 326 | 118 | 919 |
-| last720d | 2024-12-25 | 73 | 1420 | 63 | 657 | 215 | 1709 |
+| 30d | 2026-11-16 | 3 | 50 | 19 | 18 | 22 | 102 |
+| last60d | 2026-10-17 | 9 | 116 | 28 | 34 | 39 | 172 |
+| 90d | 2026-09-17 | 14 | 179 | 30 | 75 | 63 | 248 |
+| last180d | 2026-06-19 | 22 | 343 | 38 | 136 | 80 | 474 |
+| 360d | 2025-12-21 | 38 | 709 | 44 | 331 | 114 | 919 |
+| last720d | 2024-12-26 | 73 | 1414 | 63 | 663 | 211 | 1708 |
 
 ## Release assets
 
@@ -233,4 +233,4 @@ Install metadata for opentofu lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:30:38Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:31:40Z._
