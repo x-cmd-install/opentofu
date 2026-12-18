@@ -14,13 +14,13 @@ x install opentofu
 
 ## 代码洞察
 
-合计: **522,190** 行代码（覆盖前 5 种语言、共 **4055** 个文件）。
+合计: **523,003** 行代码（覆盖前 5 种语言、共 **4062** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 454,895 | 70,761 | 63,445 | 1950 |
+| Go | 455,679 | 71,022 | 63,520 | 1953 |
 | Json | 42,633 | 0 | 9 | 428 |
-| Hcl | 15,831 | 984 | 2,809 | 1618 |
+| Hcl | 15,860 | 984 | 2,816 | 1622 |
 | Protobuf | 7,826 | 3,556 | 1,769 | 24 |
 | Sh | 437 | 140 | 104 | 35 |
 
@@ -32,197 +32,197 @@ x install opentofu
 
 ## 发布
 
-- **最新版本**: `v1.13.11` (2026-11-30)
-- **最近提交**: 2026-12-15
+- **最新版本**: `v1.13.12` (2026-12-17)
+- **最近提交**: 2026-12-17
 - **Release 含资产**: 164 个
 
 ## 流行度
 
-- **Star**: 31,251 · **Fork**: 1,472 · **开放 issue**: 1,920 · **贡献者**: 218
+- **Star**: 31,262 · **Fork**: 1,475 · **开放 issue**: 1,921 · **贡献者**: 218
 
 ## 累计统计
 
-- **发布数**: 116 · **已合并 PR**: 2429 · **开放 PR**: 72 · **已关闭 issue**: 1605 · **开放 issue**: 315 · **提交数**: 34117
+- **发布数**: 118 · **已合并 PR**: 2431 · **开放 PR**: 74 · **已关闭 issue**: 1606 · **开放 issue**: 315 · **提交数**: 34122
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 3 | 50 | 19 | 18 | 22 | 102 |
-| last60d | 2026-10-17 | 9 | 116 | 28 | 34 | 39 | 172 |
-| 90d | 2026-09-17 | 14 | 179 | 30 | 75 | 63 | 248 |
-| last180d | 2026-06-19 | 22 | 343 | 38 | 136 | 80 | 474 |
-| 360d | 2025-12-21 | 38 | 709 | 44 | 331 | 114 | 919 |
-| last720d | 2024-12-26 | 73 | 1414 | 63 | 663 | 211 | 1708 |
+| 30d | 2026-11-18 | 5 | 49 | 20 | 15 | 18 | 107 |
+| last60d | 2026-10-19 | 11 | 113 | 30 | 33 | 38 | 177 |
+| 90d | 2026-09-19 | 15 | 180 | 32 | 75 | 62 | 253 |
+| last180d | 2026-06-21 | 24 | 345 | 40 | 136 | 79 | 479 |
+| 360d | 2025-12-23 | 40 | 710 | 46 | 329 | 113 | 924 |
+| last720d | 2024-12-28 | 74 | 1416 | 65 | 663 | 211 | 1712 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [tofu_1.13.11_386.apk](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_386.apk) | 32.1 MiB | `other` |
-| [tofu_1.13.11_386.apk.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_386.apk.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_386.apk.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_386.apk.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_386.apk.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_386.apk.sig) | 96 B | `other` |
-| [tofu_1.13.11_386.deb](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_386.deb) | 30.8 MiB | `other` |
-| [tofu_1.13.11_386.deb.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_386.deb.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_386.deb.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_386.deb.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_386.deb.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_386.deb.sig) | 96 B | `other` |
-| [tofu_1.13.11_386.rpm](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_386.rpm) | 31.7 MiB | `other` |
-| [tofu_1.13.11_386.rpm.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_386.rpm.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_386.rpm.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_386.rpm.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_386.rpm.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_386.rpm.sig) | 96 B | `other` |
-| [tofu_1.13.11_amd64.apk](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.apk) | 35.1 MiB | `other` |
-| [tofu_1.13.11_amd64.apk.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.apk.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_amd64.apk.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.apk.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_amd64.apk.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.apk.sig) | 96 B | `other` |
-| [tofu_1.13.11_amd64.deb](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.deb) | 33.5 MiB | `runtime/deb/amd64` |
-| [tofu_1.13.11_amd64.deb.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.deb.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_amd64.deb.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.deb.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_amd64.deb.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.deb.sig) | 96 B | `other` |
-| [tofu_1.13.11_amd64.rpm](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.rpm) | 34.6 MiB | `other` |
-| [tofu_1.13.11_amd64.rpm.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.rpm.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_amd64.rpm.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.rpm.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_amd64.rpm.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_amd64.rpm.sig) | 96 B | `other` |
-| [tofu_1.13.11_arm.apk](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm.apk) | 32.4 MiB | `other` |
-| [tofu_1.13.11_arm.apk.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm.apk.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_arm.apk.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm.apk.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_arm.apk.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm.apk.sig) | 96 B | `other` |
-| [tofu_1.13.11_arm.deb](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm.deb) | 31.1 MiB | `other` |
-| [tofu_1.13.11_arm.deb.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm.deb.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_arm.deb.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm.deb.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_arm.deb.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm.deb.sig) | 96 B | `other` |
-| [tofu_1.13.11_arm.rpm](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm.rpm) | 32.0 MiB | `other` |
-| [tofu_1.13.11_arm.rpm.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm.rpm.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_arm.rpm.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm.rpm.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_arm.rpm.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm.rpm.sig) | 96 B | `other` |
-| [tofu_1.13.11_arm64.apk](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.apk) | 31.1 MiB | `other` |
-| [tofu_1.13.11_arm64.apk.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.apk.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_arm64.apk.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.apk.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_arm64.apk.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.apk.sig) | 96 B | `other` |
-| [tofu_1.13.11_arm64.deb](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.deb) | 29.9 MiB | `runtime/deb/arm64` |
-| [tofu_1.13.11_arm64.deb.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.deb.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_arm64.deb.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.deb.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_arm64.deb.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.deb.sig) | 96 B | `other` |
-| [tofu_1.13.11_arm64.rpm](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.rpm) | 30.7 MiB | `other` |
-| [tofu_1.13.11_arm64.rpm.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.rpm.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_arm64.rpm.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.rpm.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_arm64.rpm.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_arm64.rpm.sig) | 96 B | `other` |
-| [tofu_1.13.11_darwin_amd64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_amd64.tar.gz) | 34.3 MiB | `native/darwin/x64` |
-| [tofu_1.13.11_darwin_amd64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_amd64.tar.gz.gpgsig) | 566 B | `native/darwin/x64` |
-| [tofu_1.13.11_darwin_amd64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_amd64.tar.gz.pem) | 3.2 KiB | `native/darwin/x64` |
-| [tofu_1.13.11_darwin_amd64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_amd64.tar.gz.sig) | 96 B | `native/darwin/x64` |
-| [tofu_1.13.11_darwin_amd64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_amd64.zip) | 34.3 MiB | `native/darwin/x64` |
-| [tofu_1.13.11_darwin_amd64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_amd64.zip.gpgsig) | 566 B | `native/darwin/x64` |
-| [tofu_1.13.11_darwin_amd64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_amd64.zip.pem) | 3.2 KiB | `native/darwin/x64` |
-| [tofu_1.13.11_darwin_amd64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_amd64.zip.sig) | 96 B | `native/darwin/x64` |
-| [tofu_1.13.11_darwin_arm64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_arm64.tar.gz) | 31.4 MiB | `native/darwin/arm64` |
-| [tofu_1.13.11_darwin_arm64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_arm64.tar.gz.gpgsig) | 566 B | `native/darwin/arm64` |
-| [tofu_1.13.11_darwin_arm64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_arm64.tar.gz.pem) | 3.2 KiB | `native/darwin/arm64` |
-| [tofu_1.13.11_darwin_arm64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_arm64.tar.gz.sig) | 96 B | `native/darwin/arm64` |
-| [tofu_1.13.11_darwin_arm64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_arm64.zip) | 31.4 MiB | `native/darwin/arm64` |
-| [tofu_1.13.11_darwin_arm64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_arm64.zip.gpgsig) | 566 B | `native/darwin/arm64` |
-| [tofu_1.13.11_darwin_arm64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_arm64.zip.pem) | 3.2 KiB | `native/darwin/arm64` |
-| [tofu_1.13.11_darwin_arm64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_arm64.zip.sig) | 96 B | `native/darwin/arm64` |
-| [tofu_1.13.11_freebsd_386.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_386.tar.gz) | 30.7 MiB | `native/unknown` |
-| [tofu_1.13.11_freebsd_386.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_386.tar.gz.gpgsig) | 565 B | `other` |
-| [tofu_1.13.11_freebsd_386.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_386.tar.gz.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_freebsd_386.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_386.tar.gz.sig) | 96 B | `other` |
-| [tofu_1.13.11_freebsd_386.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_386.zip) | 30.7 MiB | `other` |
-| [tofu_1.13.11_freebsd_386.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_386.zip.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_freebsd_386.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_386.zip.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_freebsd_386.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_386.zip.sig) | 96 B | `other` |
-| [tofu_1.13.11_freebsd_amd64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_amd64.tar.gz) | 33.5 MiB | `native/linux/x64` |
-| [tofu_1.13.11_freebsd_amd64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_amd64.tar.gz.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_freebsd_amd64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_amd64.tar.gz.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_freebsd_amd64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_amd64.tar.gz.sig) | 96 B | `other` |
-| [tofu_1.13.11_freebsd_amd64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_amd64.zip) | 33.5 MiB | `other` |
-| [tofu_1.13.11_freebsd_amd64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_amd64.zip.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_freebsd_amd64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_amd64.zip.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_freebsd_amd64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_amd64.zip.sig) | 96 B | `other` |
-| [tofu_1.13.11_freebsd_arm.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_arm.tar.gz) | 31.1 MiB | `native/linux/arm` |
-| [tofu_1.13.11_freebsd_arm.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_arm.tar.gz.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_freebsd_arm.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_arm.tar.gz.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_freebsd_arm.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_arm.tar.gz.sig) | 96 B | `other` |
-| [tofu_1.13.11_freebsd_arm.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_arm.zip) | 31.1 MiB | `other` |
-| [tofu_1.13.11_freebsd_arm.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_arm.zip.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_freebsd_arm.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_arm.zip.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_freebsd_arm.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_freebsd_arm.zip.sig) | 96 B | `other` |
-| [tofu_1.13.11_linux_386.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_386.tar.gz) | 30.8 MiB | `native/unknown` |
-| [tofu_1.13.11_linux_386.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_386.tar.gz.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_linux_386.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_386.tar.gz.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_linux_386.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_386.tar.gz.sig) | 96 B | `other` |
-| [tofu_1.13.11_linux_386.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_386.zip) | 30.8 MiB | `other` |
-| [tofu_1.13.11_linux_386.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_386.zip.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_linux_386.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_386.zip.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_linux_386.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_386.zip.sig) | 96 B | `other` |
-| [tofu_1.13.11_linux_amd64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_amd64.tar.gz) | 33.5 MiB | `native/linux/x64` |
-| [tofu_1.13.11_linux_amd64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_amd64.tar.gz.gpgsig) | 566 B | `native/linux/x64` |
-| [tofu_1.13.11_linux_amd64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_amd64.tar.gz.pem) | 3.2 KiB | `native/linux/x64` |
-| [tofu_1.13.11_linux_amd64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_amd64.tar.gz.sig) | 96 B | `native/linux/x64` |
-| [tofu_1.13.11_linux_amd64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_amd64.zip) | 33.5 MiB | `native/linux/x64` |
-| [tofu_1.13.11_linux_amd64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_amd64.zip.gpgsig) | 566 B | `native/linux/x64` |
-| [tofu_1.13.11_linux_amd64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_amd64.zip.pem) | 3.2 KiB | `native/linux/x64` |
-| [tofu_1.13.11_linux_amd64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_amd64.zip.sig) | 96 B | `native/linux/x64` |
-| [tofu_1.13.11_linux_arm.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm.tar.gz) | 31.1 MiB | `native/linux/arm` |
-| [tofu_1.13.11_linux_arm.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm.tar.gz.gpgsig) | 566 B | `native/linux/arm` |
-| [tofu_1.13.11_linux_arm.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm.tar.gz.pem) | 3.2 KiB | `native/linux/arm` |
-| [tofu_1.13.11_linux_arm.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm.tar.gz.sig) | 96 B | `native/linux/arm` |
-| [tofu_1.13.11_linux_arm.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm.zip) | 31.1 MiB | `native/linux/arm` |
-| [tofu_1.13.11_linux_arm.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm.zip.gpgsig) | 566 B | `native/linux/arm` |
-| [tofu_1.13.11_linux_arm.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm.zip.pem) | 3.2 KiB | `native/linux/arm` |
-| [tofu_1.13.11_linux_arm.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm.zip.sig) | 96 B | `native/linux/arm` |
-| [tofu_1.13.11_linux_arm64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm64.tar.gz) | 29.9 MiB | `native/linux/arm64` |
-| [tofu_1.13.11_linux_arm64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm64.tar.gz.gpgsig) | 566 B | `native/linux/arm64` |
-| [tofu_1.13.11_linux_arm64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm64.tar.gz.pem) | 3.2 KiB | `native/linux/arm64` |
-| [tofu_1.13.11_linux_arm64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm64.tar.gz.sig) | 96 B | `native/linux/arm64` |
-| [tofu_1.13.11_linux_arm64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm64.zip) | 29.9 MiB | `native/linux/arm64` |
-| [tofu_1.13.11_linux_arm64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm64.zip.gpgsig) | 566 B | `native/linux/arm64` |
-| [tofu_1.13.11_linux_arm64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm64.zip.pem) | 3.2 KiB | `native/linux/arm64` |
-| [tofu_1.13.11_linux_arm64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm64.zip.sig) | 96 B | `native/linux/arm64` |
-| [tofu_1.13.11_openbsd_amd64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_openbsd_amd64.tar.gz) | 33.5 MiB | `native/linux/x64` |
-| [tofu_1.13.11_openbsd_amd64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_openbsd_amd64.tar.gz.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_openbsd_amd64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_openbsd_amd64.tar.gz.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_openbsd_amd64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_openbsd_amd64.tar.gz.sig) | 96 B | `other` |
-| [tofu_1.13.11_openbsd_amd64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_openbsd_amd64.zip) | 33.5 MiB | `other` |
-| [tofu_1.13.11_openbsd_amd64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_openbsd_amd64.zip.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_openbsd_amd64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_openbsd_amd64.zip.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_openbsd_amd64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_openbsd_amd64.zip.sig) | 96 B | `other` |
-| [tofu_1.13.11_SHA256SUMS](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_SHA256SUMS) | 3.7 KiB | `other` |
-| [tofu_1.13.11_SHA256SUMS.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_SHA256SUMS.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_SHA256SUMS.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_SHA256SUMS.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_SHA256SUMS.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_SHA256SUMS.sig) | 96 B | `other` |
-| [tofu_1.13.11_solaris_amd64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_solaris_amd64.tar.gz) | 33.5 MiB | `native/linux/x64` |
-| [tofu_1.13.11_solaris_amd64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_solaris_amd64.tar.gz.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_solaris_amd64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_solaris_amd64.tar.gz.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_solaris_amd64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_solaris_amd64.tar.gz.sig) | 96 B | `other` |
-| [tofu_1.13.11_solaris_amd64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_solaris_amd64.zip) | 33.5 MiB | `other` |
-| [tofu_1.13.11_solaris_amd64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_solaris_amd64.zip.gpgsig) | 566 B | `other` |
-| [tofu_1.13.11_solaris_amd64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_solaris_amd64.zip.pem) | 3.2 KiB | `other` |
-| [tofu_1.13.11_solaris_amd64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_solaris_amd64.zip.sig) | 96 B | `other` |
-| [tofu_1.13.11_windows_386.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_386.tar.gz) | 32.5 MiB | `native/win/x64` |
-| [tofu_1.13.11_windows_386.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_386.tar.gz.gpgsig) | 566 B | `native/win/x64` |
-| [tofu_1.13.11_windows_386.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_386.tar.gz.pem) | 3.2 KiB | `native/win/x64` |
-| [tofu_1.13.11_windows_386.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_386.tar.gz.sig) | 96 B | `native/win/x64` |
-| [tofu_1.13.11_windows_386.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_386.zip) | 32.5 MiB | `native/win/x64` |
-| [tofu_1.13.11_windows_386.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_386.zip.gpgsig) | 566 B | `native/win/x64` |
-| [tofu_1.13.11_windows_386.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_386.zip.pem) | 3.2 KiB | `native/win/x64` |
-| [tofu_1.13.11_windows_386.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_386.zip.sig) | 96 B | `native/win/x64` |
-| [tofu_1.13.11_windows_amd64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_amd64.tar.gz) | 34.3 MiB | `native/win/x64` |
-| [tofu_1.13.11_windows_amd64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_amd64.tar.gz.gpgsig) | 566 B | `native/win/x64` |
-| [tofu_1.13.11_windows_amd64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_amd64.tar.gz.pem) | 3.2 KiB | `native/win/x64` |
-| [tofu_1.13.11_windows_amd64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_amd64.tar.gz.sig) | 96 B | `native/win/x64` |
-| [tofu_1.13.11_windows_amd64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_amd64.zip) | 34.3 MiB | `native/win/x64` |
-| [tofu_1.13.11_windows_amd64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_amd64.zip.gpgsig) | 566 B | `native/win/x64` |
-| [tofu_1.13.11_windows_amd64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_amd64.zip.pem) | 3.2 KiB | `native/win/x64` |
-| [tofu_1.13.11_windows_amd64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_amd64.zip.sig) | 96 B | `native/win/x64` |
-| [tofu_1.13.11_windows_arm64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_arm64.tar.gz) | 30.1 MiB | `native/win/arm64` |
-| [tofu_1.13.11_windows_arm64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_arm64.tar.gz.gpgsig) | 566 B | `native/win/arm64` |
-| [tofu_1.13.11_windows_arm64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_arm64.tar.gz.pem) | 3.2 KiB | `native/win/arm64` |
-| [tofu_1.13.11_windows_arm64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_arm64.tar.gz.sig) | 96 B | `native/win/arm64` |
-| [tofu_1.13.11_windows_arm64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_arm64.zip) | 30.1 MiB | `native/win/arm64` |
-| [tofu_1.13.11_windows_arm64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_arm64.zip.gpgsig) | 566 B | `native/win/arm64` |
-| [tofu_1.13.11_windows_arm64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_arm64.zip.pem) | 3.2 KiB | `native/win/arm64` |
-| [tofu_1.13.11_windows_arm64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_arm64.zip.sig) | 96 B | `native/win/arm64` |
+| [tofu_1.13.12_386.apk](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.apk) | 32.2 MiB | `other` |
+| [tofu_1.13.12_386.apk.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.apk.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_386.apk.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.apk.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_386.apk.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.apk.sig) | 96 B | `other` |
+| [tofu_1.13.12_386.deb](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.deb) | 30.8 MiB | `other` |
+| [tofu_1.13.12_386.deb.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.deb.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_386.deb.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.deb.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_386.deb.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.deb.sig) | 96 B | `other` |
+| [tofu_1.13.12_386.rpm](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.rpm) | 31.8 MiB | `other` |
+| [tofu_1.13.12_386.rpm.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.rpm.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_386.rpm.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.rpm.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_386.rpm.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.rpm.sig) | 96 B | `other` |
+| [tofu_1.13.12_amd64.apk](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.apk) | 35.1 MiB | `other` |
+| [tofu_1.13.12_amd64.apk.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.apk.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_amd64.apk.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.apk.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_amd64.apk.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.apk.sig) | 96 B | `other` |
+| [tofu_1.13.12_amd64.deb](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.deb) | 33.5 MiB | `runtime/deb/amd64` |
+| [tofu_1.13.12_amd64.deb.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.deb.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_amd64.deb.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.deb.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_amd64.deb.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.deb.sig) | 96 B | `other` |
+| [tofu_1.13.12_amd64.rpm](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.rpm) | 34.6 MiB | `other` |
+| [tofu_1.13.12_amd64.rpm.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.rpm.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_amd64.rpm.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.rpm.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_amd64.rpm.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.rpm.sig) | 96 B | `other` |
+| [tofu_1.13.12_arm.apk](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.apk) | 32.5 MiB | `other` |
+| [tofu_1.13.12_arm.apk.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.apk.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_arm.apk.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.apk.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_arm.apk.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.apk.sig) | 96 B | `other` |
+| [tofu_1.13.12_arm.deb](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.deb) | 31.2 MiB | `other` |
+| [tofu_1.13.12_arm.deb.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.deb.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_arm.deb.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.deb.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_arm.deb.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.deb.sig) | 96 B | `other` |
+| [tofu_1.13.12_arm.rpm](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.rpm) | 32.0 MiB | `other` |
+| [tofu_1.13.12_arm.rpm.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.rpm.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_arm.rpm.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.rpm.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_arm.rpm.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.rpm.sig) | 96 B | `other` |
+| [tofu_1.13.12_arm64.apk](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.apk) | 31.1 MiB | `other` |
+| [tofu_1.13.12_arm64.apk.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.apk.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_arm64.apk.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.apk.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_arm64.apk.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.apk.sig) | 96 B | `other` |
+| [tofu_1.13.12_arm64.deb](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.deb) | 29.9 MiB | `runtime/deb/arm64` |
+| [tofu_1.13.12_arm64.deb.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.deb.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_arm64.deb.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.deb.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_arm64.deb.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.deb.sig) | 96 B | `other` |
+| [tofu_1.13.12_arm64.rpm](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.rpm) | 30.7 MiB | `other` |
+| [tofu_1.13.12_arm64.rpm.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.rpm.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_arm64.rpm.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.rpm.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_arm64.rpm.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.rpm.sig) | 96 B | `other` |
+| [tofu_1.13.12_darwin_amd64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.tar.gz) | 34.3 MiB | `native/darwin/x64` |
+| [tofu_1.13.12_darwin_amd64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.tar.gz.gpgsig) | 566 B | `native/darwin/x64` |
+| [tofu_1.13.12_darwin_amd64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.tar.gz.pem) | 3.2 KiB | `native/darwin/x64` |
+| [tofu_1.13.12_darwin_amd64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.tar.gz.sig) | 96 B | `native/darwin/x64` |
+| [tofu_1.13.12_darwin_amd64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.zip) | 34.3 MiB | `native/darwin/x64` |
+| [tofu_1.13.12_darwin_amd64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.zip.gpgsig) | 566 B | `native/darwin/x64` |
+| [tofu_1.13.12_darwin_amd64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.zip.pem) | 3.2 KiB | `native/darwin/x64` |
+| [tofu_1.13.12_darwin_amd64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.zip.sig) | 96 B | `native/darwin/x64` |
+| [tofu_1.13.12_darwin_arm64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.tar.gz) | 31.5 MiB | `native/darwin/arm64` |
+| [tofu_1.13.12_darwin_arm64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.tar.gz.gpgsig) | 566 B | `native/darwin/arm64` |
+| [tofu_1.13.12_darwin_arm64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.tar.gz.pem) | 3.2 KiB | `native/darwin/arm64` |
+| [tofu_1.13.12_darwin_arm64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.tar.gz.sig) | 96 B | `native/darwin/arm64` |
+| [tofu_1.13.12_darwin_arm64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.zip) | 31.5 MiB | `native/darwin/arm64` |
+| [tofu_1.13.12_darwin_arm64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.zip.gpgsig) | 566 B | `native/darwin/arm64` |
+| [tofu_1.13.12_darwin_arm64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.zip.pem) | 3.2 KiB | `native/darwin/arm64` |
+| [tofu_1.13.12_darwin_arm64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.zip.sig) | 96 B | `native/darwin/arm64` |
+| [tofu_1.13.12_freebsd_386.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.tar.gz) | 30.7 MiB | `native/unknown` |
+| [tofu_1.13.12_freebsd_386.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.tar.gz.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_freebsd_386.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.tar.gz.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_freebsd_386.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.tar.gz.sig) | 96 B | `other` |
+| [tofu_1.13.12_freebsd_386.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.zip) | 30.7 MiB | `other` |
+| [tofu_1.13.12_freebsd_386.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.zip.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_freebsd_386.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.zip.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_freebsd_386.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.zip.sig) | 96 B | `other` |
+| [tofu_1.13.12_freebsd_amd64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.tar.gz) | 33.5 MiB | `native/linux/x64` |
+| [tofu_1.13.12_freebsd_amd64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.tar.gz.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_freebsd_amd64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.tar.gz.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_freebsd_amd64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.tar.gz.sig) | 96 B | `other` |
+| [tofu_1.13.12_freebsd_amd64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.zip) | 33.5 MiB | `other` |
+| [tofu_1.13.12_freebsd_amd64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.zip.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_freebsd_amd64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.zip.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_freebsd_amd64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.zip.sig) | 96 B | `other` |
+| [tofu_1.13.12_freebsd_arm.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.tar.gz) | 31.1 MiB | `native/linux/arm` |
+| [tofu_1.13.12_freebsd_arm.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.tar.gz.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_freebsd_arm.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.tar.gz.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_freebsd_arm.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.tar.gz.sig) | 96 B | `other` |
+| [tofu_1.13.12_freebsd_arm.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.zip) | 31.1 MiB | `other` |
+| [tofu_1.13.12_freebsd_arm.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.zip.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_freebsd_arm.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.zip.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_freebsd_arm.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.zip.sig) | 96 B | `other` |
+| [tofu_1.13.12_linux_386.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.tar.gz) | 30.8 MiB | `native/unknown` |
+| [tofu_1.13.12_linux_386.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.tar.gz.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_linux_386.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.tar.gz.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_linux_386.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.tar.gz.sig) | 96 B | `other` |
+| [tofu_1.13.12_linux_386.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.zip) | 30.8 MiB | `other` |
+| [tofu_1.13.12_linux_386.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.zip.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_linux_386.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.zip.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_linux_386.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.zip.sig) | 96 B | `other` |
+| [tofu_1.13.12_linux_amd64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.tar.gz) | 33.5 MiB | `native/linux/x64` |
+| [tofu_1.13.12_linux_amd64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.tar.gz.gpgsig) | 566 B | `native/linux/x64` |
+| [tofu_1.13.12_linux_amd64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.tar.gz.pem) | 3.2 KiB | `native/linux/x64` |
+| [tofu_1.13.12_linux_amd64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.tar.gz.sig) | 96 B | `native/linux/x64` |
+| [tofu_1.13.12_linux_amd64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.zip) | 33.5 MiB | `native/linux/x64` |
+| [tofu_1.13.12_linux_amd64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.zip.gpgsig) | 566 B | `native/linux/x64` |
+| [tofu_1.13.12_linux_amd64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.zip.pem) | 3.2 KiB | `native/linux/x64` |
+| [tofu_1.13.12_linux_amd64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.zip.sig) | 96 B | `native/linux/x64` |
+| [tofu_1.13.12_linux_arm.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.tar.gz) | 31.2 MiB | `native/linux/arm` |
+| [tofu_1.13.12_linux_arm.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.tar.gz.gpgsig) | 566 B | `native/linux/arm` |
+| [tofu_1.13.12_linux_arm.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.tar.gz.pem) | 3.2 KiB | `native/linux/arm` |
+| [tofu_1.13.12_linux_arm.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.tar.gz.sig) | 96 B | `native/linux/arm` |
+| [tofu_1.13.12_linux_arm.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.zip) | 31.2 MiB | `native/linux/arm` |
+| [tofu_1.13.12_linux_arm.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.zip.gpgsig) | 566 B | `native/linux/arm` |
+| [tofu_1.13.12_linux_arm.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.zip.pem) | 3.2 KiB | `native/linux/arm` |
+| [tofu_1.13.12_linux_arm.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.zip.sig) | 96 B | `native/linux/arm` |
+| [tofu_1.13.12_linux_arm64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.tar.gz) | 29.9 MiB | `native/linux/arm64` |
+| [tofu_1.13.12_linux_arm64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.tar.gz.gpgsig) | 566 B | `native/linux/arm64` |
+| [tofu_1.13.12_linux_arm64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.tar.gz.pem) | 3.2 KiB | `native/linux/arm64` |
+| [tofu_1.13.12_linux_arm64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.tar.gz.sig) | 96 B | `native/linux/arm64` |
+| [tofu_1.13.12_linux_arm64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.zip) | 29.9 MiB | `native/linux/arm64` |
+| [tofu_1.13.12_linux_arm64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.zip.gpgsig) | 566 B | `native/linux/arm64` |
+| [tofu_1.13.12_linux_arm64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.zip.pem) | 3.2 KiB | `native/linux/arm64` |
+| [tofu_1.13.12_linux_arm64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.zip.sig) | 96 B | `native/linux/arm64` |
+| [tofu_1.13.12_openbsd_amd64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.tar.gz) | 33.5 MiB | `native/linux/x64` |
+| [tofu_1.13.12_openbsd_amd64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.tar.gz.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_openbsd_amd64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.tar.gz.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_openbsd_amd64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.tar.gz.sig) | 96 B | `other` |
+| [tofu_1.13.12_openbsd_amd64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.zip) | 33.5 MiB | `other` |
+| [tofu_1.13.12_openbsd_amd64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.zip.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_openbsd_amd64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.zip.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_openbsd_amd64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.zip.sig) | 96 B | `other` |
+| [tofu_1.13.12_SHA256SUMS](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_SHA256SUMS) | 3.7 KiB | `other` |
+| [tofu_1.13.12_SHA256SUMS.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_SHA256SUMS.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_SHA256SUMS.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_SHA256SUMS.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_SHA256SUMS.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_SHA256SUMS.sig) | 96 B | `other` |
+| [tofu_1.13.12_solaris_amd64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_solaris_amd64.tar.gz) | 33.5 MiB | `native/linux/x64` |
+| [tofu_1.13.12_solaris_amd64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_solaris_amd64.tar.gz.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_solaris_amd64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_solaris_amd64.tar.gz.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_solaris_amd64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_solaris_amd64.tar.gz.sig) | 96 B | `other` |
+| [tofu_1.13.12_solaris_amd64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_solaris_amd64.zip) | 33.5 MiB | `other` |
+| [tofu_1.13.12_solaris_amd64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_solaris_amd64.zip.gpgsig) | 566 B | `other` |
+| [tofu_1.13.12_solaris_amd64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_solaris_amd64.zip.pem) | 3.2 KiB | `other` |
+| [tofu_1.13.12_solaris_amd64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_solaris_amd64.zip.sig) | 96 B | `other` |
+| [tofu_1.13.12_windows_386.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.tar.gz) | 32.5 MiB | `native/win/x64` |
+| [tofu_1.13.12_windows_386.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.tar.gz.gpgsig) | 566 B | `native/win/x64` |
+| [tofu_1.13.12_windows_386.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.tar.gz.pem) | 3.2 KiB | `native/win/x64` |
+| [tofu_1.13.12_windows_386.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.tar.gz.sig) | 96 B | `native/win/x64` |
+| [tofu_1.13.12_windows_386.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.zip) | 32.5 MiB | `native/win/x64` |
+| [tofu_1.13.12_windows_386.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.zip.gpgsig) | 566 B | `native/win/x64` |
+| [tofu_1.13.12_windows_386.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.zip.pem) | 3.2 KiB | `native/win/x64` |
+| [tofu_1.13.12_windows_386.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.zip.sig) | 96 B | `native/win/x64` |
+| [tofu_1.13.12_windows_amd64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.tar.gz) | 34.4 MiB | `native/win/x64` |
+| [tofu_1.13.12_windows_amd64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.tar.gz.gpgsig) | 566 B | `native/win/x64` |
+| [tofu_1.13.12_windows_amd64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.tar.gz.pem) | 3.2 KiB | `native/win/x64` |
+| [tofu_1.13.12_windows_amd64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.tar.gz.sig) | 96 B | `native/win/x64` |
+| [tofu_1.13.12_windows_amd64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.zip) | 34.4 MiB | `native/win/x64` |
+| [tofu_1.13.12_windows_amd64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.zip.gpgsig) | 566 B | `native/win/x64` |
+| [tofu_1.13.12_windows_amd64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.zip.pem) | 3.2 KiB | `native/win/x64` |
+| [tofu_1.13.12_windows_amd64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.zip.sig) | 96 B | `native/win/x64` |
+| [tofu_1.13.12_windows_arm64.tar.gz](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.tar.gz) | 30.1 MiB | `native/win/arm64` |
+| [tofu_1.13.12_windows_arm64.tar.gz.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.tar.gz.gpgsig) | 566 B | `native/win/arm64` |
+| [tofu_1.13.12_windows_arm64.tar.gz.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.tar.gz.pem) | 3.2 KiB | `native/win/arm64` |
+| [tofu_1.13.12_windows_arm64.tar.gz.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.tar.gz.sig) | 96 B | `native/win/arm64` |
+| [tofu_1.13.12_windows_arm64.zip](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.zip) | 30.1 MiB | `native/win/arm64` |
+| [tofu_1.13.12_windows_arm64.zip.gpgsig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.zip.gpgsig) | 566 B | `native/win/arm64` |
+| [tofu_1.13.12_windows_arm64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.zip.pem) | 3.2 KiB | `native/win/arm64` |
+| [tofu_1.13.12_windows_arm64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.zip.sig) | 96 B | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -233,4 +233,4 @@ opentofu 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261216.yml` · 2026-12-16T14:31:41Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:29:18Z._
