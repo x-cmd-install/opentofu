@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 33724022,
       "digest": "sha256:a6a1beae293a6e78e7af3278917791bbbb265ab969b8d58e504a3b7145a79d91",
-      "download_count": 54,
+      "download_count": 67,
       "created_at": "2026-12-17T13:46:31Z",
       "updated_at": "2026-12-17T13:46:34Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.apk"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:cee4fd60508697ef0133e3a5f299dc08c99617958a1556d0eb15c5a1fe18c7b5",
-      "download_count": 135,
+      "download_count": 190,
       "created_at": "2026-12-17T13:46:57Z",
       "updated_at": "2026-12-17T13:46:57Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.apk.gpgsig"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:3c3061b765c4c15c0682715c83bb4ea3bc64c38d5da79357d4f226cacc9c6564",
-      "download_count": 134,
+      "download_count": 189,
       "created_at": "2026-12-17T13:47:09Z",
       "updated_at": "2026-12-17T13:47:10Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.apk.pem"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:2c9074af4d6469bb688af1e7c4d62a9cd87bcb592fd353a40d3967ad3347b512",
-      "download_count": 134,
+      "download_count": 189,
       "created_at": "2026-12-17T13:47:09Z",
       "updated_at": "2026-12-17T13:47:10Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.apk.sig"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 32314010,
       "digest": "sha256:8712f093aa75bec1a31848823680fd1f38e6694ad692d27e68f6f9aa9b28ee13",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-17T13:46:32Z",
       "updated_at": "2026-12-17T13:46:34Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:9f071ba39bf6ba3bba04a809b3087cfa5c1d2656d2028ee8e51bd127bfe33b4e",
-      "download_count": 134,
+      "download_count": 189,
       "created_at": "2026-12-17T13:46:57Z",
       "updated_at": "2026-12-17T13:46:58Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.deb.gpgsig"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:e6f48a3099591e52d61601ea77412f76a8f5244622ff6fe5bc3b118d6c8ccaa7",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:10Z",
       "updated_at": "2026-12-17T13:47:11Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.deb.pem"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:498cb24f3275f3a8cfd33ca4e8b348e3b693c2946321c8197700f7c04912cbaf",
-      "download_count": 134,
+      "download_count": 189,
       "created_at": "2026-12-17T13:47:10Z",
       "updated_at": "2026-12-17T13:47:10Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.deb.sig"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 33301418,
       "digest": "sha256:f0e46c877c9357d1da5ceb460c9f947c6852b0b2846e80b08b4a3964b9975222",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-17T13:46:32Z",
       "updated_at": "2026-12-17T13:46:34Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.rpm"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:da58b1458908b1eed74e78be6890403717cada39ff98a1fa937468edd4ae0718",
-      "download_count": 134,
+      "download_count": 189,
       "created_at": "2026-12-17T13:46:57Z",
       "updated_at": "2026-12-17T13:46:57Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.rpm.gpgsig"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:0ea2db0b3b21019f00d6dbe0c4cff9388e31be5cbafd9ac8cc6dd05446c605d3",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:10Z",
       "updated_at": "2026-12-17T13:47:10Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.rpm.pem"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:944d9f3a4ecc07425f3749a6c3498fd034de10a5f434adfcbb2e783c3252d0d4",
-      "download_count": 134,
+      "download_count": 189,
       "created_at": "2026-12-17T13:47:09Z",
       "updated_at": "2026-12-17T13:47:10Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_386.rpm.sig"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 36804352,
       "digest": "sha256:cd180a12ae1e4663fafb68b66f502bb77d857042dbdb4c3d94f33b3b2569301d",
-      "download_count": 72,
+      "download_count": 92,
       "created_at": "2026-12-17T13:46:34Z",
       "updated_at": "2026-12-17T13:46:37Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.apk"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:be0211c2af8b1ecf72b472e24b78983c01b599898fe6ce7c25fc32b6b2ef315b",
-      "download_count": 135,
+      "download_count": 191,
       "created_at": "2026-12-17T13:46:58Z",
       "updated_at": "2026-12-17T13:46:58Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.apk.gpgsig"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:1ee3bbb78badd83280e8e26f3a0a0bda00924bb56ceb75ff3b2fe2fdabff2e0b",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:12Z",
       "updated_at": "2026-12-17T13:47:12Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.apk.pem"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:63ce3496577acdcd5c70ce4268817d23a07fce4a91b4e1b7899a309fe9b5d82b",
-      "download_count": 135,
+      "download_count": 190,
       "created_at": "2026-12-17T13:47:11Z",
       "updated_at": "2026-12-17T13:47:12Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.apk.sig"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 35161460,
       "digest": "sha256:0a2b01f6e6acc5080d875d38725718247b8a154d3afe1a04936372dceb665722",
-      "download_count": 240,
+      "download_count": 297,
       "created_at": "2026-12-17T13:46:36Z",
       "updated_at": "2026-12-17T13:46:41Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.deb"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:5d2841d0b3f62ac6509373f364fda4b913001834ba3db25571f05319298b2e8f",
-      "download_count": 136,
+      "download_count": 194,
       "created_at": "2026-12-17T13:46:58Z",
       "updated_at": "2026-12-17T13:46:59Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.deb.gpgsig"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:2697ba621a372a46d49af17318451da069085039f7abc0da681e25e02b247c87",
-      "download_count": 134,
+      "download_count": 189,
       "created_at": "2026-12-17T13:47:12Z",
       "updated_at": "2026-12-17T13:47:13Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.deb.pem"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:c0ffe6455d0aff529d2f493a9249a5c192b8b8440ae83691f748b2766862cf6d",
-      "download_count": 136,
+      "download_count": 191,
       "created_at": "2026-12-17T13:47:12Z",
       "updated_at": "2026-12-17T13:47:13Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.deb.sig"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 36279267,
       "digest": "sha256:bd613c90b6b5ff9d3388dc5f8937ef9354f79c21bc3cd831ae292bfbfb05f7a8",
-      "download_count": 35,
+      "download_count": 40,
       "created_at": "2026-12-17T13:46:34Z",
       "updated_at": "2026-12-17T13:46:42Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.rpm"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:6e64a9b6907af3d5a4b03534c0280e5b0c63ab43fa78760c15c00ad27c124f1d",
-      "download_count": 135,
+      "download_count": 191,
       "created_at": "2026-12-17T13:46:58Z",
       "updated_at": "2026-12-17T13:46:58Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.rpm.gpgsig"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:edb2a5e53c5e52983fa12d0bf8646871d72011f1ce2b0f4cb7a1d4d982e5581a",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:12Z",
       "updated_at": "2026-12-17T13:47:13Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.rpm.pem"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:ddea8428a32a772542fa2d267428bdcc4c3ff7906725cf53e488f352d401e2f8",
-      "download_count": 135,
+      "download_count": 191,
       "created_at": "2026-12-17T13:47:12Z",
       "updated_at": "2026-12-17T13:47:12Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_amd64.rpm.sig"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 34043652,
       "digest": "sha256:0d5d6647a566127782848d6b0d5ac4e9a7c4111c20fef1f5afb3b467e32afa01",
-      "download_count": 43,
+      "download_count": 55,
       "created_at": "2026-12-17T13:46:40Z",
       "updated_at": "2026-12-17T13:46:41Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.apk"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:4096cf6d97982d9552f59ac06de8634e4d6df21d5d123d3a43227e0f2a10a28c",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:46:59Z",
       "updated_at": "2026-12-17T13:47:00Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.apk.gpgsig"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:80f7415d0055a2ea6ca86ac38e236e34f63af00783a788fd16d9ca362112d7c5",
-      "download_count": 130,
+      "download_count": 185,
       "created_at": "2026-12-17T13:47:14Z",
       "updated_at": "2026-12-17T13:47:14Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.apk.pem"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:167d6964bed950978ef9e2a19600741113c5c81aba3224609fce9b90a180ddc6",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:14Z",
       "updated_at": "2026-12-17T13:47:14Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.apk.sig"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 32681026,
       "digest": "sha256:708e3ed00890071206d42519b93a5c26ad1b20882bf171301200a51c9ee90757",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-17T13:46:41Z",
       "updated_at": "2026-12-17T13:46:43Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.deb"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:fd565853898c06d331343c4736a93cd68a853f5a0665529793cfa6ab4c859dbc",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:47:00Z",
       "updated_at": "2026-12-17T13:47:00Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.deb.gpgsig"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:fc728f7e3ae8221f5164f0bd5a75f7f0877e52529fb84512d3576aec502cef4f",
-      "download_count": 130,
+      "download_count": 185,
       "created_at": "2026-12-17T13:47:15Z",
       "updated_at": "2026-12-17T13:47:16Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.deb.pem"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:a20e9e1d80a0edafd19687420fc64e6bfa312c39319a14537ccce118ce75bac1",
-      "download_count": 132,
+      "download_count": 187,
       "created_at": "2026-12-17T13:47:15Z",
       "updated_at": "2026-12-17T13:47:15Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.deb.sig"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 33585881,
       "digest": "sha256:ba282a280d9f2106309b58391f668daa508f1c4468fa067f2e6b2fa2e88b035b",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-17T13:46:41Z",
       "updated_at": "2026-12-17T13:46:43Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.rpm"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:8d519ab034fa46ed2a53e59140205c8e651b83d223a4fb9fa61b1cc5725f3cd0",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:46:59Z",
       "updated_at": "2026-12-17T13:47:00Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.rpm.gpgsig"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:c9f95f54ffcd4430223141921c0ee1267f5fd5ce0499c8b2a977f62c063d626a",
-      "download_count": 130,
+      "download_count": 185,
       "created_at": "2026-12-17T13:47:14Z",
       "updated_at": "2026-12-17T13:47:15Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.rpm.pem"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:02d0035c9ca88362ef133c88023520d5014a27ec75e15934cf976d1bb9c338c7",
-      "download_count": 132,
+      "download_count": 187,
       "created_at": "2026-12-17T13:47:14Z",
       "updated_at": "2026-12-17T13:47:15Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm.rpm.sig"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 32658693,
       "digest": "sha256:c709580405f08f40678f1d1ff50ce15173c59c1d36464643df1112fd70aa432a",
-      "download_count": 74,
+      "download_count": 95,
       "created_at": "2026-12-17T13:46:43Z",
       "updated_at": "2026-12-17T13:46:46Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.apk"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:e0b42ebd318614be2fca9763a65807229358e671125869c353fa77590d3793f3",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:47:00Z",
       "updated_at": "2026-12-17T13:47:01Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.apk.gpgsig"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:a076ed323958634f61deb16c15decfddb12abc2e023949b4134857de706a27e3",
-      "download_count": 130,
+      "download_count": 185,
       "created_at": "2026-12-17T13:47:16Z",
       "updated_at": "2026-12-17T13:47:17Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.apk.pem"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:b13f16304ca1602dff837d14a3b2a015c74c5f8c64fa05d4f41ff4a7920eccde",
-      "download_count": 132,
+      "download_count": 187,
       "created_at": "2026-12-17T13:47:16Z",
       "updated_at": "2026-12-17T13:47:17Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.apk.sig"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 31348436,
       "digest": "sha256:9b892bc87a2c0fa3b8519d050f455741da163d7d82294ad7bf6fff688f3cf950",
-      "download_count": 77,
+      "download_count": 104,
       "created_at": "2026-12-17T13:46:45Z",
       "updated_at": "2026-12-17T13:46:47Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.deb"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:2cebb8e9ed58b75c7e39611e5e990ae1fb5e55078b6fc2188c9e44038f19b7c7",
-      "download_count": 131,
+      "download_count": 187,
       "created_at": "2026-12-17T13:47:01Z",
       "updated_at": "2026-12-17T13:47:02Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.deb.gpgsig"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:132587837c1652b90fa72a1a662bbd96a1853188eb0e0e6764da1762841e38bf",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:47:17Z",
       "updated_at": "2026-12-17T13:47:18Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.deb.pem"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:3997166f4ac002d1e034a63e668c1e6dc89ef4ca2802e26a34865401862c6dc2",
-      "download_count": 132,
+      "download_count": 187,
       "created_at": "2026-12-17T13:47:17Z",
       "updated_at": "2026-12-17T13:47:18Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.deb.sig"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 32182074,
       "digest": "sha256:7fe0a671ca9aff301da2df9de0579c5ec8227af760ba0c9d3688447c1e3f5fa0",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-17T13:46:44Z",
       "updated_at": "2026-12-17T13:46:46Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.rpm"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:e10c3ea1110cc62751d926c26fc567a0fd9a3a9883674f1ae4584e2d41d5071c",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:47:01Z",
       "updated_at": "2026-12-17T13:47:01Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.rpm.gpgsig"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:d681d2bb4103adf357f812f860867d5421973619020bba6f024de35e861df9ac",
-      "download_count": 130,
+      "download_count": 185,
       "created_at": "2026-12-17T13:47:17Z",
       "updated_at": "2026-12-17T13:47:18Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.rpm.pem"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:b140bf76493378b97ec8fc63fb2611786fd7d1ec84fb6cc4a20c5494cf22cd1f",
-      "download_count": 132,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:17Z",
       "updated_at": "2026-12-17T13:47:17Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_arm64.rpm.sig"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 35992247,
       "digest": "sha256:b6c95b9491f2c724a9a74c654e71a627a3a81a347543733f47bc2c9bce7e51ac",
-      "download_count": 82,
+      "download_count": 94,
       "created_at": "2026-12-17T13:46:23Z",
       "updated_at": "2026-12-17T13:46:25Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.tar.gz"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:becaf50fea687568615b73874b33fb67ce40ab2d0c760d3aa0056233134eeaea",
-      "download_count": 133,
+      "download_count": 189,
       "created_at": "2026-12-17T13:46:53Z",
       "updated_at": "2026-12-17T13:46:54Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.tar.gz.gpgsig"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:7d0519db8ab0db25f9ebc5293d4d2f2fc67361043f53e00f9dbe12dd47624a49",
-      "download_count": 133,
+      "download_count": 189,
       "created_at": "2026-12-17T13:47:01Z",
       "updated_at": "2026-12-17T13:47:02Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.tar.gz.pem"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:6f82011d998054a4a6002700d43d94b6de5ab1ef8aa37937ca5212fe58810137",
-      "download_count": 134,
+      "download_count": 190,
       "created_at": "2026-12-17T13:47:01Z",
       "updated_at": "2026-12-17T13:47:02Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.tar.gz.sig"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 35989115,
       "digest": "sha256:2c49affe9dee02d066c03ea3c5f50222e89d3116bde0153029f6ce4d9295d033",
-      "download_count": 107,
+      "download_count": 145,
       "created_at": "2026-12-17T13:46:23Z",
       "updated_at": "2026-12-17T13:46:25Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.zip"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:cc264df42fa15e3e9ef27c8cfd60fb713dfc3a3850906dd94a59799d7dd81329",
-      "download_count": 133,
+      "download_count": 189,
       "created_at": "2026-12-17T13:46:53Z",
       "updated_at": "2026-12-17T13:46:54Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.zip.gpgsig"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:f9aa1cb48e97df37c4d85172e9539b1cd6aacee019d20b45a91a742a0f8c75a8",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:46:59Z",
       "updated_at": "2026-12-17T13:46:59Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.zip.pem"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:72f1d1a854587808582870bdc24e9cd1c0658b9e8027f1423aacf4227d0cd6d1",
-      "download_count": 132,
+      "download_count": 187,
       "created_at": "2026-12-17T13:46:58Z",
       "updated_at": "2026-12-17T13:46:59Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.zip.sig"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 33004270,
       "digest": "sha256:12f61c1179823f2026f62c98c47bbb1a877e6a0b31a895adb864ede393dab655",
-      "download_count": 560,
+      "download_count": 804,
       "created_at": "2026-12-17T13:46:23Z",
       "updated_at": "2026-12-17T13:46:25Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.tar.gz"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:8b5841d2a8bb479ad237998665858f8e256e66cd07cd9b824791e617ea9bd95b",
-      "download_count": 132,
+      "download_count": 187,
       "created_at": "2026-12-17T13:46:54Z",
       "updated_at": "2026-12-17T13:46:55Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.tar.gz.gpgsig"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:198258894ea09314304f4aad8a6476809e810ecb06a3630a22cdedf355d731ce",
-      "download_count": 140,
+      "download_count": 201,
       "created_at": "2026-12-17T13:47:05Z",
       "updated_at": "2026-12-17T13:47:05Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.tar.gz.pem"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:d98026df822bec3ec4cc47c0eaf5925fbb4f80a7873577026ac542109c44ccf4",
-      "download_count": 141,
+      "download_count": 202,
       "created_at": "2026-12-17T13:47:05Z",
       "updated_at": "2026-12-17T13:47:05Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.tar.gz.sig"
@@ -2227,7 +2227,7 @@
       "state": "uploaded",
       "size": 33002317,
       "digest": "sha256:bf62a19ec5c3b3fbaf7209240abdb6a93e0d446b105977a82c37734799c52151",
-      "download_count": 653,
+      "download_count": 859,
       "created_at": "2026-12-17T13:46:23Z",
       "updated_at": "2026-12-17T13:46:25Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.zip"
@@ -2263,7 +2263,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:d2ecff8c3779429feed38a06c258eeddde13cb4d476ab36189fea49150c5c198",
-      "download_count": 132,
+      "download_count": 187,
       "created_at": "2026-12-17T13:46:54Z",
       "updated_at": "2026-12-17T13:46:55Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.zip.gpgsig"
@@ -2299,7 +2299,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:f40610c32cf6777578a2a3ef6cab2fdeacdea0e9425ee121d83ced3036bc8a10",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:47:04Z",
       "updated_at": "2026-12-17T13:47:05Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.zip.pem"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:c10c057113faf0e7758ac6ef73c9e5b7a5d25d2f6acb283d76d696af2ba26a08",
-      "download_count": 132,
+      "download_count": 187,
       "created_at": "2026-12-17T13:47:04Z",
       "updated_at": "2026-12-17T13:47:04Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.zip.sig"
@@ -2371,7 +2371,7 @@
       "state": "uploaded",
       "size": 32239157,
       "digest": "sha256:03b0b3a6e1178907cbfde75b0721f3f729b323d96416fefb40fad1f2ca0dd75e",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-17T13:46:26Z",
       "updated_at": "2026-12-17T13:46:28Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.tar.gz"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:874d4f478e1581687422f46fb8f2387db057919fadcf2d8b009a008826e2e456",
-      "download_count": 132,
+      "download_count": 187,
       "created_at": "2026-12-17T13:46:55Z",
       "updated_at": "2026-12-17T13:46:55Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.tar.gz.gpgsig"
@@ -2443,7 +2443,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:6307e7fcb4b626f798a61e790b4476d5c22ca9c1eea9662e6a88cd91c2fe6389",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:47:06Z",
       "updated_at": "2026-12-17T13:47:06Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.tar.gz.pem"
@@ -2479,7 +2479,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:fabce647ee31ab191e8a429292d80c6e7e18c6af15f1d93c2e256e89e4a5cd63",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:06Z",
       "updated_at": "2026-12-17T13:47:06Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.tar.gz.sig"
@@ -2515,7 +2515,7 @@
       "state": "uploaded",
       "size": 32235552,
       "digest": "sha256:cf2ff1f3c8285b52d700d8c204fbc58e4f9c18f86bf8d9403b7f84fb9c5b48a7",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-17T13:46:26Z",
       "updated_at": "2026-12-17T13:46:27Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.zip"
@@ -2551,7 +2551,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:95bf7dcbda8c3272ea7e5003d6636f771ad94cc0b032a5300cc1a19662df97e4",
-      "download_count": 132,
+      "download_count": 187,
       "created_at": "2026-12-17T13:46:55Z",
       "updated_at": "2026-12-17T13:46:55Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.zip.gpgsig"
@@ -2587,7 +2587,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:7173271b1e0f44e3c2abc320d568d0787be107085b34753f6cfe5b1b49beb81b",
-      "download_count": 132,
+      "download_count": 187,
       "created_at": "2026-12-17T13:47:05Z",
       "updated_at": "2026-12-17T13:47:06Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.zip.pem"
@@ -2623,7 +2623,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:57c77689e903b3e232b455724f0b858b3de61f0185d1bbcf62e6c732e7d6925a",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:05Z",
       "updated_at": "2026-12-17T13:47:06Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_386.zip.sig"
@@ -2659,7 +2659,7 @@
       "state": "uploaded",
       "size": 35128445,
       "digest": "sha256:5b4d844408638b85f72824b249c1e121a8182150126e2c929c3746c100586fef",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-17T13:46:26Z",
       "updated_at": "2026-12-17T13:46:31Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.tar.gz"
@@ -2695,7 +2695,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:1b59bd0c192551d5e57fc54fa653462c67877638754ef1e83adfbbc74b8c5d0e",
-      "download_count": 133,
+      "download_count": 189,
       "created_at": "2026-12-17T13:46:55Z",
       "updated_at": "2026-12-17T13:46:56Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.tar.gz.gpgsig"
@@ -2731,7 +2731,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:6c93e575456a9e3ae34f71527c9d982b3f1afa94a7cf06497bbe49eff4ce04ca",
-      "download_count": 132,
+      "download_count": 187,
       "created_at": "2026-12-17T13:47:07Z",
       "updated_at": "2026-12-17T13:47:07Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.tar.gz.pem"
@@ -2767,7 +2767,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:4cc3cea71376ce0510912a59cbb2e4b124dc925e1ece4f990a7f6caa80125324",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:07Z",
       "updated_at": "2026-12-17T13:47:07Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.tar.gz.sig"
@@ -2803,7 +2803,7 @@
       "state": "uploaded",
       "size": 35131789,
       "digest": "sha256:9d373afc3c44dcaa3599261fa6d6102f0de85a351fd55d631666438d7751df0e",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-17T13:46:26Z",
       "updated_at": "2026-12-17T13:46:28Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.zip"
@@ -2839,7 +2839,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:be92758247568e2de8d64ffc272cf32aa0079a5b7fe1944e7900912dd61a1963",
-      "download_count": 133,
+      "download_count": 189,
       "created_at": "2026-12-17T13:46:55Z",
       "updated_at": "2026-12-17T13:46:56Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.zip.gpgsig"
@@ -2875,7 +2875,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:95c1aedd162c5ad12c76b0d930a07f29df75a4f7a77bd299146aa3748fffcf3e",
-      "download_count": 132,
+      "download_count": 187,
       "created_at": "2026-12-17T13:47:06Z",
       "updated_at": "2026-12-17T13:47:07Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.zip.pem"
@@ -2911,7 +2911,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:fe808e05ef00d693219298de90629243826a0d3411efef49645d348c16ede221",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:06Z",
       "updated_at": "2026-12-17T13:47:07Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_amd64.zip.sig"
@@ -2947,7 +2947,7 @@
       "state": "uploaded",
       "size": 32645837,
       "digest": "sha256:0f4ecfa7aae4d30f621a0079126e0286dc806cf164f1d2af313d939a2761adb5",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-17T13:46:29Z",
       "updated_at": "2026-12-17T13:46:31Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.tar.gz"
@@ -2983,7 +2983,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:f2c6ca565d7b6137fa5c2446fa7b0c55d42e00377deb7edd643ccc4a89d22f82",
-      "download_count": 130,
+      "download_count": 185,
       "created_at": "2026-12-17T13:46:56Z",
       "updated_at": "2026-12-17T13:46:56Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.tar.gz.gpgsig"
@@ -3019,7 +3019,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:e6ee62cc3356e0308cc2aa4dd858161b1f179da8d9f9040a0492e25f6418de99",
-      "download_count": 130,
+      "download_count": 185,
       "created_at": "2026-12-17T13:47:08Z",
       "updated_at": "2026-12-17T13:47:08Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.tar.gz.pem"
@@ -3055,7 +3055,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:e6795ac9ef2202b9e71d73a1c3a54948aca8cc830a6c4babae5550941155fe16",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:47:08Z",
       "updated_at": "2026-12-17T13:47:08Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.tar.gz.sig"
@@ -3091,7 +3091,7 @@
       "state": "uploaded",
       "size": 32643277,
       "digest": "sha256:1700918cd96ca835ee3ae863767c82a79d88580372013aa92378ed81e32a90b8",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-17T13:46:28Z",
       "updated_at": "2026-12-17T13:46:30Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.zip"
@@ -3127,7 +3127,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:34c19e39bedc700b7065608c15790a9eb4d87667606b6650aa36c5277b65560c",
-      "download_count": 130,
+      "download_count": 185,
       "created_at": "2026-12-17T13:46:56Z",
       "updated_at": "2026-12-17T13:46:56Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.zip.gpgsig"
@@ -3163,7 +3163,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:41b44b8c94a6e3a9b535d1d96f0f6a343ec3f9621a85a55d8c4328a4e717a1a8",
-      "download_count": 130,
+      "download_count": 185,
       "created_at": "2026-12-17T13:47:07Z",
       "updated_at": "2026-12-17T13:47:07Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.zip.pem"
@@ -3199,7 +3199,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:e5f86a3961db63b71936714f52e7ef4e5f3f137390b623a9abd7d41f67fc4633",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:47:07Z",
       "updated_at": "2026-12-17T13:47:08Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_freebsd_arm.zip.sig"
@@ -3235,7 +3235,7 @@
       "state": "uploaded",
       "size": 32321893,
       "digest": "sha256:83253b3e8b0358a911df4e5f1f2012dcb0ba0c80dde4c38551bc703bcf4697d7",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-17T13:46:31Z",
       "updated_at": "2026-12-17T13:46:32Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.tar.gz"
@@ -3271,7 +3271,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:10b012cc8550a1be5d923bbadc0b750b079e2d98e33e6f2c31f931bdcc89f8cd",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:46:56Z",
       "updated_at": "2026-12-17T13:46:57Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.tar.gz.gpgsig"
@@ -3307,7 +3307,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:ab6939d85c707e08952f31a8197daa5e3ab62bbb78490a670ce7f0c00ed94f61",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:09Z",
       "updated_at": "2026-12-17T13:47:09Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.tar.gz.pem"
@@ -3343,7 +3343,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:45eadae491094faeed8e69e049de4ee65dfc8f207600828e57bdf43374e8628b",
-      "download_count": 135,
+      "download_count": 190,
       "created_at": "2026-12-17T13:47:08Z",
       "updated_at": "2026-12-17T13:47:09Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.tar.gz.sig"
@@ -3379,7 +3379,7 @@
       "state": "uploaded",
       "size": 32319044,
       "digest": "sha256:7eecc5d93a93368e51345af170e1a5d8ee59d54c30f8879bf81616c522317d01",
-      "download_count": 16,
+      "download_count": 20,
       "created_at": "2026-12-17T13:46:29Z",
       "updated_at": "2026-12-17T13:46:30Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.zip"
@@ -3415,7 +3415,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:34922be678ef59ae17d25509aa2e306530ca0f1f33d4c9cfa05ab65f14c3e300",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:46:56Z",
       "updated_at": "2026-12-17T13:46:57Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.zip.gpgsig"
@@ -3451,7 +3451,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:5258292fa231f2b8a995d46d4db981e7389b7362163d22de0a121187fca12f7d",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:08Z",
       "updated_at": "2026-12-17T13:47:09Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.zip.pem"
@@ -3487,7 +3487,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:43323fdf188b0de0031de57ec46fb7910291fb477ca27f1c897234dc87e84922",
-      "download_count": 135,
+      "download_count": 190,
       "created_at": "2026-12-17T13:47:08Z",
       "updated_at": "2026-12-17T13:47:09Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_386.zip.sig"
@@ -3523,7 +3523,7 @@
       "state": "uploaded",
       "size": 35172153,
       "digest": "sha256:febcebe26ebe2929634b30af516666aa37ca41a96d327c05282180e3f135eaa7",
-      "download_count": 14095,
+      "download_count": 21383,
       "created_at": "2026-12-17T13:46:34Z",
       "updated_at": "2026-12-17T13:46:37Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.tar.gz"
@@ -3559,7 +3559,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:a0cfafd6774a635f6e456579a1f3e31a435f29e1fbf457e5376becdba1c07aa0",
-      "download_count": 151,
+      "download_count": 208,
       "created_at": "2026-12-17T13:46:58Z",
       "updated_at": "2026-12-17T13:46:58Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.tar.gz.gpgsig"
@@ -3595,7 +3595,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:b321555a6f6b765e788403d75616c25bf8f71aecc7f44175b3ec5d40c131e848",
-      "download_count": 696,
+      "download_count": 862,
       "created_at": "2026-12-17T13:47:11Z",
       "updated_at": "2026-12-17T13:47:12Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.tar.gz.pem"
@@ -3631,7 +3631,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:733032c99e9d3ec719d9676523392902c7422fa425e0fde9d37718dfe08460f5",
-      "download_count": 697,
+      "download_count": 863,
       "created_at": "2026-12-17T13:47:11Z",
       "updated_at": "2026-12-17T13:47:12Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.tar.gz.sig"
@@ -3667,7 +3667,7 @@
       "state": "uploaded",
       "size": 35167878,
       "digest": "sha256:8b3aaaedb04ee0744419d9af85b19f86f7c2e9573c1624bb6cadd3d7ed4634db",
-      "download_count": 72178,
+      "download_count": 98996,
       "created_at": "2026-12-17T13:46:33Z",
       "updated_at": "2026-12-17T13:46:35Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.zip"
@@ -3703,7 +3703,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:1e5feb742a1609abd3b73e0b62f61f19429ff9607f47d61d589c31aa632f42a4",
-      "download_count": 223,
+      "download_count": 340,
       "created_at": "2026-12-17T13:46:57Z",
       "updated_at": "2026-12-17T13:46:57Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.zip.gpgsig"
@@ -3739,7 +3739,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:b5c30b76ed9ef9124e61a18763dd66f1344ca7e01c98c8469e865940888dd4f0",
-      "download_count": 144,
+      "download_count": 199,
       "created_at": "2026-12-17T13:47:11Z",
       "updated_at": "2026-12-17T13:47:11Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.zip.pem"
@@ -3775,7 +3775,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:5032578f8248f480659a655d1bd8f44ab01e93ff3731b46f674a2703b669bbd4",
-      "download_count": 147,
+      "download_count": 202,
       "created_at": "2026-12-17T13:47:10Z",
       "updated_at": "2026-12-17T13:47:11Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.zip.sig"
@@ -3811,7 +3811,7 @@
       "state": "uploaded",
       "size": 32683983,
       "digest": "sha256:c474602be328f4a5e677917e8f4fd2927c5e5e6c2f593e83e9bf164ebdbf74dd",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-17T13:46:38Z",
       "updated_at": "2026-12-17T13:46:40Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.tar.gz"
@@ -3847,7 +3847,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:65cbd063dfcfd030853661050ac867c86bf7f865347a50e94aecb526ad31ac05",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:46:59Z",
       "updated_at": "2026-12-17T13:47:00Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.tar.gz.gpgsig"
@@ -3883,7 +3883,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:3b778b0710baf1de0d9990dae851eca54c896bccbdadef8a2bfecaf3722a29ec",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:47:13Z",
       "updated_at": "2026-12-17T13:47:14Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.tar.gz.pem"
@@ -3919,7 +3919,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:3d934c25e315d1ac50894e36b2990ecdfa25db45089eed48aa83858ba07fc356",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:13Z",
       "updated_at": "2026-12-17T13:47:14Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.tar.gz.sig"
@@ -3955,7 +3955,7 @@
       "state": "uploaded",
       "size": 32686739,
       "digest": "sha256:be2b42e03f5fbc25dee1206d5b4f35dfd09340c7c1f4ca933c994b78119e1761",
-      "download_count": 11,
+      "download_count": 15,
       "created_at": "2026-12-17T13:46:37Z",
       "updated_at": "2026-12-17T13:46:39Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.zip"
@@ -3991,7 +3991,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:062253066c54d8c0b7e198583e7b261aecff852667b03189f34d9bace1cb1bdd",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:46:59Z",
       "updated_at": "2026-12-17T13:46:59Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.zip.gpgsig"
@@ -4027,7 +4027,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:c5cd9ff7c6305e791903e1c2348378d3101fa7b5875f5aba3a9fb1c155c3aa74",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:47:13Z",
       "updated_at": "2026-12-17T13:47:14Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.zip.pem"
@@ -4063,7 +4063,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:6ca4de6c521a0e864b70075136681b3558caa6b5256b3637f6c22da28dab5ca7",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:13Z",
       "updated_at": "2026-12-17T13:47:13Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm.zip.sig"
@@ -4099,7 +4099,7 @@
       "state": "uploaded",
       "size": 31354605,
       "digest": "sha256:527353c62e14b9204064511e0b41edf01891e920f4ae916bf729513ac850ddc1",
-      "download_count": 2615,
+      "download_count": 4464,
       "created_at": "2026-12-17T13:46:43Z",
       "updated_at": "2026-12-17T13:46:45Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.tar.gz"
@@ -4135,7 +4135,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:02e6826acf6da152c7484d395b80e31da534d3cab2ea2b0575d598f4331f86cb",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:00Z",
       "updated_at": "2026-12-17T13:47:01Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.tar.gz.gpgsig"
@@ -4171,7 +4171,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:b2e3c45945dff91a009c26c54f69916b8747289a8b3f72520475c11f81f80d76",
-      "download_count": 133,
+      "download_count": 195,
       "created_at": "2026-12-17T13:47:16Z",
       "updated_at": "2026-12-17T13:47:17Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.tar.gz.pem"
@@ -4207,7 +4207,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:53275c512216fa37c2bf4b9f369178861357f85fdd0d3f6b1528fec12def9928",
-      "download_count": 135,
+      "download_count": 197,
       "created_at": "2026-12-17T13:47:16Z",
       "updated_at": "2026-12-17T13:47:16Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.tar.gz.sig"
@@ -4243,7 +4243,7 @@
       "state": "uploaded",
       "size": 31354505,
       "digest": "sha256:b7e63253f186194c3b6f3a394dc6b80ee3eda728d65014997cc38cec9d40f6cc",
-      "download_count": 7267,
+      "download_count": 9289,
       "created_at": "2026-12-17T13:46:42Z",
       "updated_at": "2026-12-17T13:46:44Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.zip"
@@ -4279,7 +4279,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:7188e4ef858188759c2ff3e24fa3f85eff9fbbe041d8ad1304ff6750a647d91c",
-      "download_count": 132,
+      "download_count": 187,
       "created_at": "2026-12-17T13:47:00Z",
       "updated_at": "2026-12-17T13:47:01Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.zip.gpgsig"
@@ -4315,7 +4315,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:9ed4162fe9c6e800796e8f3f6193e7a49a9166f70e0ff4e2ee42fcc6d8e95ef2",
-      "download_count": 131,
+      "download_count": 186,
       "created_at": "2026-12-17T13:47:15Z",
       "updated_at": "2026-12-17T13:47:16Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.zip.pem"
@@ -4351,7 +4351,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:01a8de648d28e7fb81e93c9642fbcbafbf3ab2030c846e8ef6b36ad32de108c5",
-      "download_count": 133,
+      "download_count": 189,
       "created_at": "2026-12-17T13:47:15Z",
       "updated_at": "2026-12-17T13:47:16Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.zip.sig"
@@ -4387,7 +4387,7 @@
       "state": "uploaded",
       "size": 35131391,
       "digest": "sha256:b04b581de7bf0c22b8ded3f9d31c4cd7aa44008698963dc24233ea35986558f3",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-17T13:46:46Z",
       "updated_at": "2026-12-17T13:46:49Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.tar.gz"
@@ -4423,7 +4423,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:fc3e154ac3d29dbeeba5dc5c9e2bd7b3e4b5742b1821d8ec55553b662e5a26d6",
-      "download_count": 134,
+      "download_count": 190,
       "created_at": "2026-12-17T13:47:02Z",
       "updated_at": "2026-12-17T13:47:02Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.tar.gz.gpgsig"
@@ -4459,7 +4459,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:653e41c54944e1103f2b30bee08a7e14bf41dbc2ea6863d55ab24d332039cac5",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:18Z",
       "updated_at": "2026-12-17T13:47:19Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.tar.gz.pem"
@@ -4495,7 +4495,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:c02bf0c5d48532755aa604a791201049889ebcd6b16e87cbde744dde6af37864",
-      "download_count": 134,
+      "download_count": 189,
       "created_at": "2026-12-17T13:47:18Z",
       "updated_at": "2026-12-17T13:47:19Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.tar.gz.sig"
@@ -4531,7 +4531,7 @@
       "state": "uploaded",
       "size": 35134431,
       "digest": "sha256:1b09cb3afd456d5ed13d3de38393f1939ab25897dd8f323b04deb5ea8aae20a8",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-17T13:46:46Z",
       "updated_at": "2026-12-17T13:46:47Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.zip"
@@ -4567,7 +4567,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:39d2ac9e8eb6a7173d6d4ea70b3751306f74e07e0f5c8faf1cd148840bee46ee",
-      "download_count": 134,
+      "download_count": 190,
       "created_at": "2026-12-17T13:47:02Z",
       "updated_at": "2026-12-17T13:47:02Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.zip.gpgsig"
@@ -4603,7 +4603,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:575452dcb61c4b915fe593235d57b27fcbcd73954d59e1a0a97d2f315ed7d9e1",
-      "download_count": 133,
+      "download_count": 188,
       "created_at": "2026-12-17T13:47:18Z",
       "updated_at": "2026-12-17T13:47:19Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.zip.pem"
@@ -4639,7 +4639,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:5d9897cbdb99b5daa5303df3640f9a6dece62f4c30d853ca19bca6d5fdce952f",
-      "download_count": 134,
+      "download_count": 189,
       "created_at": "2026-12-17T13:47:18Z",
       "updated_at": "2026-12-17T13:47:18Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_openbsd_amd64.zip.sig"
@@ -4675,7 +4675,7 @@
       "state": "uploaded",
       "size": 3774,
       "digest": "sha256:88d0b520e8f029785b4d666cd40c917152c745d3313b0e876aa8368af92df4a3",
-      "download_count": 61441,
+      "download_count": 82549,
       "created_at": "2026-12-17T13:46:53Z",
       "updated_at": "2026-12-17T13:46:53Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_SHA256SUMS"
@@ -4711,7 +4711,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:ec5f1d0ba6342af623c3e3605cd1e3a9b63aac9186e5b3dace96ee94fc546737",
-      "download_count": 20283,
+      "download_count": 26682,
       "created_at": "2026-12-17T13:47:04Z",
       "updated_at": "2026-12-17T13:47:05Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_SHA256SUMS.gpgsig"
@@ -4747,7 +4747,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:28559c796388f4e8131f998b15c81ea5fe64e68b96bc4be8264157caa9cedb40",
-      "download_count": 6696,
+      "download_count": 7971,
       "created_at": "2026-12-17T13:47:23Z",
       "updated_at": "2026-12-17T13:47:23Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_SHA256SUMS.pem"
@@ -4783,7 +4783,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:52f819c585c784a4270ae1c22fba4feb891832eacab032481338ef4781c693ab",
-      "download_count": 6686,
+      "download_count": 7957,
       "created_at": "2026-12-17T13:47:22Z",
       "updated_at": "2026-12-17T13:47:23Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_SHA256SUMS.sig"
@@ -4819,7 +4819,7 @@
       "state": "uploaded",
       "size": 35129461,
       "digest": "sha256:f8544b1977db9788f42fe082529056228cbd3fa8d5e9cf4666dad531b6a84af6",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-17T13:46:47Z",
       "updated_at": "2026-12-17T13:46:52Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_solaris_amd64.tar.gz"
@@ -4855,7 +4855,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:96c60c185ec897f194689a849e2f787504c2e5c553b923b7f3eadfd44e826484",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-17T13:47:02Z",
       "updated_at": "2026-12-17T13:47:03Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_solaris_amd64.tar.gz.gpgsig"
@@ -4963,7 +4963,7 @@
       "state": "uploaded",
       "size": 35130319,
       "digest": "sha256:7fdf0bbba240d8c0f0bb87387a2283fe1b4dd3a047e6d79e4c760488a493d05e",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-17T13:46:47Z",
       "updated_at": "2026-12-17T13:46:49Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_solaris_amd64.zip"
@@ -4999,7 +4999,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:cc8fbe822afacf1916b256beb4f7868db4cd7282fb90bc0ef86766df7401db1a",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-17T13:47:02Z",
       "updated_at": "2026-12-17T13:47:03Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_solaris_amd64.zip.gpgsig"
@@ -5107,7 +5107,7 @@
       "state": "uploaded",
       "size": 34114769,
       "digest": "sha256:3cfd039ad11f3db139f95af63ba3a2ffd94fda21dd7206549df2b0bd2db59dbb",
-      "download_count": 12,
+      "download_count": 17,
       "created_at": "2026-12-17T13:46:49Z",
       "updated_at": "2026-12-17T13:46:51Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.tar.gz"
@@ -5143,7 +5143,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:8284d4e71fdb79a24428b37e71a488d212f5bed5a2aa74797d6d50694111da93",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-17T13:47:03Z",
       "updated_at": "2026-12-17T13:47:03Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.tar.gz.gpgsig"
@@ -5179,7 +5179,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:9da29eff0c2bbb72760fbc5d381626db786d4c1e745a0a1bc48c7cc924ed3a77",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-17T13:47:20Z",
       "updated_at": "2026-12-17T13:47:21Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.tar.gz.pem"
@@ -5215,7 +5215,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:ab73a848e7bb71e87e03b098abb2a34c8d4745991756a0e44b3483e824794999",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-17T13:47:20Z",
       "updated_at": "2026-12-17T13:47:21Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.tar.gz.sig"
@@ -5251,7 +5251,7 @@
       "state": "uploaded",
       "size": 34112035,
       "digest": "sha256:e50239362bb97170fe7faa69237fa8517bc88be349ed7fdf6d8fd47deee4382d",
-      "download_count": 96,
+      "download_count": 114,
       "created_at": "2026-12-17T13:46:48Z",
       "updated_at": "2026-12-17T13:46:50Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.zip"
@@ -5287,7 +5287,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:ffe394923c1f1ec6ed864eac19beb013ed182d8cf9d82824a1d0fadf10790172",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-17T13:47:03Z",
       "updated_at": "2026-12-17T13:47:03Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.zip.gpgsig"
@@ -5323,7 +5323,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:7dafa7f23c6249dcad62ae631961f64ec5175449c4b945299b02c9ef3d9431e2",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-17T13:47:20Z",
       "updated_at": "2026-12-17T13:47:21Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.zip.pem"
@@ -5359,7 +5359,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:5e459293f0532d5de78fb6cbc6db71a072833c0889ba1ffc1fb78210bb020127",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-17T13:47:19Z",
       "updated_at": "2026-12-17T13:47:20Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_386.zip.sig"
@@ -5395,7 +5395,7 @@
       "state": "uploaded",
       "size": 36027134,
       "digest": "sha256:671e55548bfb619793a1bc0f52c01f0f040a7c48696de4d973689871f429e5b9",
-      "download_count": 60,
+      "download_count": 90,
       "created_at": "2026-12-17T13:46:50Z",
       "updated_at": "2026-12-17T13:46:53Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.tar.gz"
@@ -5431,7 +5431,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:861fd8597c3e7fa275915972b5ff52e0f083077697ab1aa93db65293d9466712",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-12-17T13:47:03Z",
       "updated_at": "2026-12-17T13:47:04Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.tar.gz.gpgsig"
@@ -5467,7 +5467,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:2e20018f9a3100b661888bfc4ba6d674de4e4fd2cd6c0ff506bc3f92e814c44a",
-      "download_count": 13,
+      "download_count": 22,
       "created_at": "2026-12-17T13:47:21Z",
       "updated_at": "2026-12-17T13:47:22Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.tar.gz.pem"
@@ -5503,7 +5503,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:c98bec3bfd36a77c27312b11d66deeb816aaf5909e989f9cb3fe01c8d8bb1b65",
-      "download_count": 14,
+      "download_count": 22,
       "created_at": "2026-12-17T13:47:21Z",
       "updated_at": "2026-12-17T13:47:21Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.tar.gz.sig"
@@ -5539,7 +5539,7 @@
       "state": "uploaded",
       "size": 36028397,
       "digest": "sha256:94cda459f6162a50fe1885dfc56ef38fd5407bccc61eea54bad82259d8397489",
-      "download_count": 1875,
+      "download_count": 2445,
       "created_at": "2026-12-17T13:46:49Z",
       "updated_at": "2026-12-17T13:46:52Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.zip"
@@ -5575,7 +5575,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:63e5d094afa6f6f7b13cb6f706aab49f77530a82aaa8d5edaf9f873d6244aab2",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-17T13:47:03Z",
       "updated_at": "2026-12-17T13:47:04Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.zip.gpgsig"
@@ -5611,7 +5611,7 @@
       "state": "uploaded",
       "size": 3292,
       "digest": "sha256:9d1c091dbfc6131673f74624c338d2fa15991b2ac437846f0062cfc59998e32e",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-17T13:47:21Z",
       "updated_at": "2026-12-17T13:47:22Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.zip.pem"
@@ -5647,7 +5647,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:d7d240f25446b772e645321a5ee377399c0a4dd8fc56ed2b83ef4083dc66f528",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-17T13:47:20Z",
       "updated_at": "2026-12-17T13:47:21Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.zip.sig"
@@ -5683,7 +5683,7 @@
       "state": "uploaded",
       "size": 31579906,
       "digest": "sha256:d3b3a31a9f20fa4fcbdfb0c2cd3b17dea28d4bdc29d13e460e4e8649a10e0cc4",
-      "download_count": 15,
+      "download_count": 18,
       "created_at": "2026-12-17T13:46:52Z",
       "updated_at": "2026-12-17T13:46:54Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.tar.gz"
@@ -5719,7 +5719,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:2e934ff9936e2f28f05a5bb0bb018f8a4732b1652132e169c759a959d2902d31",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-17T13:47:04Z",
       "updated_at": "2026-12-17T13:47:04Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.tar.gz.gpgsig"
@@ -5755,7 +5755,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:7a9c76b2b9be890843b044c9b446c93c4133ba88091ca94cd79f0f179a69ca49",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-17T13:47:22Z",
       "updated_at": "2026-12-17T13:47:23Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.tar.gz.pem"
@@ -5791,7 +5791,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:c9787aa490e25de8f62759bb8bf8e8c0a5f0a939c1b3c7e4c4dbf7471385d821",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-17T13:47:22Z",
       "updated_at": "2026-12-17T13:47:23Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.tar.gz.sig"
@@ -5827,7 +5827,7 @@
       "state": "uploaded",
       "size": 31589905,
       "digest": "sha256:cedb739ff68b08641bb4943ae33b599c45e3a4dc9a6a4191d9415bd10bf972a5",
-      "download_count": 117,
+      "download_count": 150,
       "created_at": "2026-12-17T13:46:52Z",
       "updated_at": "2026-12-17T13:46:54Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.zip"
@@ -5863,7 +5863,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": "sha256:57c3bb6589deb05072639d807f2fdb19ebc35db940495fffd8d4d0465f37cc4a",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-17T13:47:03Z",
       "updated_at": "2026-12-17T13:47:04Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.zip.gpgsig"
@@ -5899,7 +5899,7 @@
       "state": "uploaded",
       "size": 3296,
       "digest": "sha256:f5d653df78c143c30c38704a72334a2dcb8af91e6c44b3ab3d6d727b7722974e",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-17T13:47:22Z",
       "updated_at": "2026-12-17T13:47:22Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.zip.pem"
@@ -5935,7 +5935,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:2864b8010ef294b6234b6ee696897446ae193d08c631f74e627b9f01d8bf07b4",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-17T13:47:21Z",
       "updated_at": "2026-12-17T13:47:22Z",
       "browser_download_url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_arm64.zip.sig"
