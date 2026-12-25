@@ -38,22 +38,22 @@ Total: **523,162** lines of code across **4062** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 31,344 · **Forks**: 1,485 · **Open issues**: 1,929 · **Contributors**: 219
+- **Stars**: 31,346 · **Forks**: 1,489 · **Open issues**: 1,931 · **Contributors**: 219
 
 ## Totals (cumulative)
 
-- **Releases**: 120 · **Merged PRs**: 2447 · **Open PRs**: 68 · **Closed issues**: 1607 · **Open issues**: 322 · **Commits**: 34125
+- **Releases**: 120 · **Merged PRs**: 2447 · **Open PRs**: 69 · **Closed issues**: 1607 · **Open issues**: 324 · **Commits**: 34125
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 6 | 56 | 13 | 15 | 21 | 95 |
-| last60d | 2026-10-25 | 11 | 117 | 23 | 31 | 41 | 152 |
-| 90d | 2026-09-25 | 17 | 186 | 25 | 72 | 68 | 244 |
-| last180d | 2026-06-27 | 25 | 349 | 34 | 133 | 85 | 462 |
-| 360d | 2025-12-29 | 42 | 725 | 40 | 329 | 119 | 927 |
-| last720d | 2025-01-03 | 75 | 1423 | 59 | 662 | 216 | 1709 |
+| 30d | 2026-11-25 | 6 | 55 | 13 | 15 | 23 | 95 |
+| last60d | 2026-10-26 | 11 | 114 | 23 | 30 | 43 | 152 |
+| 90d | 2026-09-26 | 17 | 186 | 26 | 72 | 69 | 244 |
+| last180d | 2026-06-28 | 25 | 349 | 35 | 133 | 87 | 462 |
+| 360d | 2025-12-30 | 42 | 723 | 41 | 329 | 120 | 927 |
+| last720d | 2025-01-04 | 75 | 1422 | 60 | 661 | 218 | 1708 |
 
 ## Release assets
 
@@ -224,6 +224,20 @@ Total: **523,162** lines of code across **4062** files in the top 5 languages.
 | [tofu_1.13.13_windows_arm64.zip.pem](https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_windows_arm64.zip.pem) | 3.2 KiB | `native/win/arm64` |
 | [tofu_1.13.13_windows_arm64.zip.sig](https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_windows_arm64.zip.sig) | 96 B | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **117** distros on [repology.org](https://repology.org/project/opentofu). **8** are ✅ on the latest upstream release, **48** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.13.11` | ⚠️ outdated |
+| Homebrew | `1.13.13` | ✅ latest |
+| Fedora rawhide | `1.13.11` | ⚠️ outdated |
+| Nix unstable | `1.13.11` | ⚠️ outdated |
+| Void | `1.13.13` | ✅ latest |
+| Alpine edge | `1.13.11` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.13.12` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for opentofu lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `opentofu` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -233,4 +247,4 @@ Install metadata for opentofu lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:14:18Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:09:09Z._
